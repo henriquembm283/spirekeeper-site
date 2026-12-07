@@ -1,6 +1,6 @@
 {
  "url": "http://localhost:8124/",
- "at": "2026-12-07T11:52:05.234Z",
+ "at": "2026-12-07T12:03:50.586Z",
  "allow": [],
  "viewports": [
   {
@@ -20,11 +20,11 @@
     0.99
    ],
    "motion": {
-    "elements": 37,
+    "elements": 39,
     "css": 0,
-    "transitions": 6,
+    "transitions": 8,
     "scripted": 31,
-    "videos": 2,
+    "videos": 4,
     "playingVideos": 0
    },
    "metrics": {
@@ -37,7 +37,7 @@
      "screens": 8,
      "words": 424,
      "img": 30,
-     "video": 2,
+     "video": 4,
      "canvas": 0,
      "svg": 0,
      "sections": 8,
@@ -45,8 +45,8 @@
      "overflowCulprits": [],
      "uiFragments": 0,
      "uiAbuse": false,
-     "realPictures": 13,
-     "videoCount": 2,
+     "realPictures": 15,
+     "videoCount": 4,
      "uiPictures": 0,
      "pictureSamples": [
       "logo.webp",
@@ -62,7 +62,7 @@
      "sideScrollers": 0,
      "brokenImages": [],
      "emoji": [],
-     "videosNoPoster": 0
+     "videosNoPoster": 2
     },
     "hero": {
      "text": "A painted tower defense with a fully voiced story.",
@@ -532,7 +532,7 @@
      "blurred": 0,
      "roundedBoxes": 0,
      "boxRadius": 0,
-     "squareMedia": 9,
+     "squareMedia": 11,
      "roundedMedia": 0,
      "mediaRadius": 0,
      "textShadow": 0,
@@ -645,14 +645,14 @@
       "height": 846,
       "words": 36,
       "media": 7,
-      "middle": 211,
+      "middle": 0,
       "heading": {
        "text": "Ember",
        "size": 58,
        "tag": "h3"
       },
       "left": 32,
-      "right": 93,
+      "right": 736,
       "textLeft": 32,
       "textRight": 781,
       "fullBleed": true,
@@ -839,7 +839,7 @@
     "css": 0,
     "transitions": 5,
     "scripted": 31,
-    "videos": 2,
+    "videos": 4,
     "playingVideos": 0
    },
    "metrics": {
@@ -848,11 +848,11 @@
      "h": 1024
     },
     "page": {
-     "height": 7090,
-     "screens": 6.9,
+     "height": 7147,
+     "screens": 7,
      "words": 390,
      "img": 30,
-     "video": 2,
+     "video": 4,
      "canvas": 0,
      "svg": 0,
      "sections": 8,
@@ -860,8 +860,8 @@
      "overflowCulprits": [],
      "uiFragments": 0,
      "uiAbuse": false,
-     "realPictures": 29,
-     "videoCount": 2,
+     "realPictures": 31,
+     "videoCount": 4,
      "uiPictures": 0,
      "pictureSamples": [
       "logo.webp",
@@ -877,7 +877,7 @@
      "sideScrollers": 0,
      "brokenImages": [],
      "emoji": [],
-     "videosNoPoster": 0
+     "videosNoPoster": 2
     },
     "hero": {
      "text": "A painted tower defense with a fully voiced story.",
@@ -1072,7 +1072,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.96,
-      "top": 5241,
+      "top": 5298,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1093,7 +1093,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.47,
-      "top": 5428,
+      "top": 5485,
       "tag": "b",
       "kind": "statement"
      },
@@ -1114,7 +1114,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.47,
-      "top": 5428,
+      "top": 5485,
       "tag": "b",
       "kind": "statement"
      },
@@ -1135,7 +1135,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.47,
-      "top": 5567,
+      "top": 5623,
       "tag": "b",
       "kind": "statement"
      },
@@ -1156,7 +1156,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.47,
-      "top": 5567,
+      "top": 5623,
       "tag": "b",
       "kind": "statement"
      },
@@ -1177,7 +1177,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.96,
-      "top": 6621,
+      "top": 6678,
       "tag": "h2",
       "kind": "heading"
      }
@@ -1345,7 +1345,7 @@
      "blurred": 0,
      "roundedBoxes": 0,
      "boxRadius": 0,
-     "squareMedia": 8,
+     "squareMedia": 10,
      "roundedMedia": 0,
      "mediaRadius": 0,
      "textShadow": 0,
@@ -1354,7 +1354,7 @@
        "count": 3,
        "iconTopped": false,
        "rounded": false,
-       "top": 5412
+       "top": 5469
       }
      ]
     },
@@ -1384,7 +1384,7 @@
      "w": 768,
      "h": 1024
     },
-    "pageH": 7090,
+    "pageH": 7147,
     "margins": {
      "left": 17,
      "right": 17
@@ -1505,7 +1505,7 @@
       "sel": "section#lands.stage",
       "tag": "section",
       "top": 4418,
-      "height": 723,
+      "height": 780,
       "words": 28,
       "media": 11,
       "middle": 6,
@@ -1527,7 +1527,7 @@
      {
       "sel": "section#play.field.on-ink",
       "tag": "section",
-      "top": 5141,
+      "top": 5198,
       "height": 1380,
       "words": 142,
       "media": 0,
@@ -1550,7 +1550,7 @@
      {
       "sel": "section.field.on-ink",
       "tag": "section",
-      "top": 6521,
+      "top": 6578,
       "height": 353,
       "words": 25,
       "media": 0,
@@ -1573,7 +1573,7 @@
      {
       "sel": "footer.foot.short",
       "tag": "footer",
-      "top": 6874,
+      "top": 6931,
       "height": 216,
       "words": 22,
       "media": 0,
@@ -1645,7 +1645,7 @@
     "css": 0,
     "transitions": 5,
     "scripted": 31,
-    "videos": 2,
+    "videos": 4,
     "playingVideos": 0
    },
    "metrics": {
@@ -1654,11 +1654,11 @@
      "h": 844
     },
     "page": {
-     "height": 6029,
-     "screens": 7.1,
+     "height": 6081,
+     "screens": 7.2,
      "words": 390,
      "img": 30,
-     "video": 2,
+     "video": 4,
      "canvas": 0,
      "svg": 0,
      "sections": 8,
@@ -1666,8 +1666,8 @@
      "overflowCulprits": [],
      "uiFragments": 0,
      "uiAbuse": false,
-     "realPictures": 7,
-     "videoCount": 2,
+     "realPictures": 9,
+     "videoCount": 4,
      "uiPictures": 0,
      "pictureSamples": [
       "shot-spires.webp",
@@ -1680,7 +1680,7 @@
      "sideScrollers": 0,
      "brokenImages": [],
      "emoji": [],
-     "videosNoPoster": 0
+     "videosNoPoster": 2
     },
     "hero": {
      "text": "A painted tower defense with a fully voiced story.",
@@ -1875,7 +1875,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.92,
-      "top": 3962,
+      "top": 4014,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1896,7 +1896,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.44,
-      "top": 4138,
+      "top": 4189,
       "tag": "b",
       "kind": "statement"
      },
@@ -1917,7 +1917,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.44,
-      "top": 4138,
+      "top": 4189,
       "tag": "b",
       "kind": "statement"
      },
@@ -1938,7 +1938,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.44,
-      "top": 4263,
+      "top": 4315,
       "tag": "b",
       "kind": "statement"
      },
@@ -1959,7 +1959,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.44,
-      "top": 4263,
+      "top": 4315,
       "tag": "b",
       "kind": "statement"
      },
@@ -1980,7 +1980,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.92,
-      "top": 5453,
+      "top": 5505,
       "tag": "h2",
       "kind": "heading"
      }
@@ -2130,7 +2130,7 @@
      "blurred": 0,
      "roundedBoxes": 0,
      "boxRadius": 0,
-     "squareMedia": 8,
+     "squareMedia": 10,
      "roundedMedia": 0,
      "mediaRadius": 0,
      "textShadow": 0,
@@ -2158,7 +2158,7 @@
      "w": 390,
      "h": 844
     },
-    "pageH": 6029,
+    "pageH": 6081,
     "margins": {
      "left": 16,
      "right": 16
@@ -2279,7 +2279,7 @@
       "sel": "section#lands.stage",
       "tag": "section",
       "top": 3333,
-      "height": 534,
+      "height": 586,
       "words": 28,
       "media": 1,
       "middle": 0,
@@ -2301,7 +2301,7 @@
      {
       "sel": "div.rail",
       "tag": "div",
-      "top": 3962,
+      "top": 4014,
       "height": 127,
       "words": 16,
       "media": 0,
@@ -2320,7 +2320,7 @@
      {
       "sel": "div.main",
       "tag": "div",
-      "top": 4122,
+      "top": 4173,
       "height": 1139,
       "words": 123,
       "media": 0,
@@ -2343,7 +2343,7 @@
      {
       "sel": "section.field.on-ink",
       "tag": "section",
-      "top": 5357,
+      "top": 5409,
       "height": 402,
       "words": 25,
       "media": 0,
@@ -2366,7 +2366,7 @@
      {
       "sel": "footer.foot.short",
       "tag": "footer",
-      "top": 5759,
+      "top": 5811,
       "height": 270,
       "words": 22,
       "media": 0,
@@ -2426,6 +2426,17 @@
    "width": 1440,
    "message": "Yellow-cream background (page background #f4f3ef, section #e9e7e0, button #f4f3ef).",
    "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "no-poster",
+   "width": 1440,
+   "message": "2 clip(s) without a poster.",
+   "fix": "Give every clip a poster frame: in the study of 100 Sites of the Day only 31% had one, and the blank or grey boxes before the clips played were recorded as faults (references/imagery.md §11).",
    "alsoAt": [
     768,
     390
