@@ -1,0 +1,2501 @@
+{
+ "url": "http://localhost:8124/",
+ "at": "2026-12-07T11:14:28.017Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 9,
+   "filled": [
+    1,
+    1,
+    0.64,
+    0.87,
+    1,
+    1,
+    1,
+    0.38,
+    0.28
+   ],
+   "motion": {
+    "elements": 37,
+    "css": 0,
+    "transitions": 6,
+    "scripted": 31,
+    "videos": 2,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 7223,
+     "screens": 8,
+     "words": 425,
+     "img": 30,
+     "video": 2,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 8,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 8,
+     "videoCount": 2,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "logo.webp",
+      "shot-spires.webp",
+      "bg-greenhollow.webp",
+      "hero-ember.webp",
+      "throne.webp",
+      "bg-greenhollow.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "A painted tower defense with a fully voiced story.",
+     "words": 9,
+     "chars": 50,
+     "lines": 2,
+     "size": 26,
+     "vw": 1.8,
+     "font": "Bricolage Grotesque",
+     "weight": 500,
+     "tracking": 0,
+     "leading": 1.25,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.4,
+     "top": 727,
+     "tag": "p",
+     "kind": "statement"
+    },
+    "h1": {
+     "text": "",
+     "words": 0,
+     "lines": 1,
+     "size": 38,
+     "font": "Bricolage Grotesque"
+    },
+    "headings": [
+     {
+      "text": "Trailer",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 56,
+      "vw": 3.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.22,
+      "top": 1141,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Screens",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 56,
+      "vw": 3.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.22,
+      "top": 2092,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "The band",
+      "words": 2,
+      "chars": 8,
+      "lines": 1,
+      "size": 56,
+      "vw": 3.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 3100,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Ember",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 82.2,
+      "vw": 5.7,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 3317,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "The Rift is open",
+      "words": 4,
+      "chars": 16,
+      "lines": 1,
+      "size": 56,
+      "vw": 3.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.33,
+      "top": 4274,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Ten painted lands",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 56,
+      "vw": 3.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.55,
+      "top": 4846,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Greenhollow",
+      "words": 1,
+      "chars": 11,
+      "lines": 1,
+      "size": 82.2,
+      "vw": 5.7,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.34,
+      "top": 5043,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "How it plays",
+      "words": 3,
+      "chars": 12,
+      "lines": 1,
+      "size": 56,
+      "vw": 3.9,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.22,
+      "top": 5692,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "7",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 93.8,
+      "vw": 6.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.05,
+      "leading": 0.86,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.16,
+      "top": 5708,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "9",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 93.8,
+      "vw": 6.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.05,
+      "leading": 0.86,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.16,
+      "top": 5708,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "68",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 93.8,
+      "vw": 6.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.05,
+      "leading": 0.86,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.16,
+      "top": 5708,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "287",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 93.8,
+      "vw": 6.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.05,
+      "leading": 0.86,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.16,
+      "top": 5708,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "Coming soon",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 137,
+      "vw": 9.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 6646,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 13,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 4,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Bricolage Grotesque",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      15,
+      19,
+      26,
+      56,
+      82,
+      94,
+      137
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "Bricolage Grotesque",
+      "size": 19,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 8.3
+     },
+     "measureChars": 49,
+     "max": {
+      "size": 137,
+      "vw": 9.5,
+      "font": "Bricolage Grotesque",
+      "text": "Coming soon"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f4f3ef",
+     "bodyBgHsl": {
+      "h": 48,
+      "s": 0.19,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#120c1e",
+       "top": 0,
+       "hsl": {
+        "h": 260,
+        "s": 0.43,
+        "l": 0.08
+       }
+      },
+      {
+       "color": "#1c1c1c",
+       "top": 954,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.11
+       }
+      },
+      {
+       "color": "#000000",
+       "top": 1141,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0
+       }
+      },
+      {
+       "color": "#f4f3ef",
+       "top": 1905,
+       "hsl": {
+        "h": 48,
+        "s": 0.19,
+        "l": 0.95
+       }
+      },
+      {
+       "color": "#e9e7e0",
+       "top": 2092,
+       "hsl": {
+        "h": 47,
+        "s": 0.17,
+        "l": 0.9
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#b8b5ad",
+       "share": 0.42
+      },
+      {
+       "color": "#f4f3ef",
+       "share": 0.37
+      },
+      {
+       "color": "#5a5852",
+       "share": 0.1
+      },
+      {
+       "color": "#222222",
+       "share": 0.08
+      },
+      {
+       "color": "#f4f3ee",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#f4f3ef",
+      "hsl": {
+       "h": 48,
+       "s": 0.19,
+       "l": 0.95
+      },
+      "fg": "#222222"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 3,
+     "inHero": 2,
+     "radius": 0,
+     "height": 52,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content",
+      "Watch the trailer"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 9,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 5692
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "video",
+      "ratio": 1
+     }
+    ],
+    "nav": {
+     "links": 0,
+     "fixed": true,
+     "height": 54,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "bricolage grotesque"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 7223,
+    "margins": {
+     "left": 32,
+     "right": 32
+    },
+    "sections": [
+     {
+      "sel": "section.gk-hero",
+      "tag": "section",
+      "top": 0,
+      "height": 900,
+      "words": 27,
+      "media": 2,
+      "middle": 223,
+      "heading": null,
+      "left": 26,
+      "right": 32,
+      "textLeft": 32,
+      "textRight": 32,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#trailer.field.on-ink",
+      "tag": "section",
+      "top": 954,
+      "height": 951,
+      "words": 18,
+      "media": 1,
+      "middle": 51,
+      "heading": {
+       "text": "Trailer",
+       "size": 56,
+       "tag": "h2"
+      },
+      "left": 32,
+      "right": 32,
+      "textLeft": 32,
+      "textRight": 1107,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#look.field.gk",
+      "tag": "section",
+      "top": 1905,
+      "height": 1008,
+      "words": 27,
+      "media": 1,
+      "middle": 32,
+      "heading": {
+       "text": "Screens",
+       "size": 56,
+       "tag": "h2"
+      },
+      "left": 32,
+      "right": 32,
+      "textLeft": 32,
+      "textRight": 531,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#heroes.stage.cast",
+      "tag": "section",
+      "top": 2912,
+      "height": 846,
+      "words": 36,
+      "media": 2,
+      "middle": 237,
+      "heading": {
+       "text": "Ember",
+       "size": 82,
+       "tag": "h3"
+      },
+      "left": 32,
+      "right": 120,
+      "textLeft": 32,
+      "textRight": 775,
+      "fullBleed": true,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#story.gk-story",
+      "tag": "section",
+      "top": 3758,
+      "height": 900,
+      "words": 53,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "The Rift is open",
+       "size": 56,
+       "tag": "h2"
+      },
+      "left": 75,
+      "right": 904,
+      "textLeft": 75,
+      "textRight": 904,
+      "fullBleed": true,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#lands.stage",
+      "tag": "section",
+      "top": 4658,
+      "height": 846,
+      "words": 61,
+      "media": 1,
+      "middle": 8,
+      "heading": {
+       "text": "Greenhollow",
+       "size": 82,
+       "tag": "h3"
+      },
+      "left": 32,
+      "right": 32,
+      "textLeft": 32,
+      "textRight": 67,
+      "fullBleed": true,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#play.field.on-ink",
+      "tag": "section",
+      "top": 5504,
+      "height": 954,
+      "words": 142,
+      "media": 0,
+      "middle": 34,
+      "heading": {
+       "text": "68",
+       "size": 94,
+       "tag": "b"
+      },
+      "left": 32,
+      "right": 42,
+      "textLeft": 32,
+      "textRight": 42,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field.gk",
+      "tag": "section",
+      "top": 6458,
+      "height": 502,
+      "words": 25,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Coming soon",
+       "size": 137,
+       "tag": "h2"
+      },
+      "left": 32,
+      "right": 687,
+      "textLeft": 32,
+      "textRight": 687,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.foot.short",
+      "tag": "footer",
+      "top": 6961,
+      "height": 262,
+      "words": 22,
+      "media": 0,
+      "middle": 292,
+      "heading": null,
+      "left": 32,
+      "right": 32,
+      "textLeft": 32,
+      "textRight": 32,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "",
+      "size": 38,
+      "top": 591,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 32,
+      "n": 12
+     },
+     {
+      "x": 63,
+      "n": 3
+     },
+     {
+      "x": 75,
+      "n": 3
+     },
+     {
+      "x": 384,
+      "n": 1
+     },
+     {
+      "x": 736,
+      "n": 1
+     },
+     {
+      "x": 1088,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 21,
+    "bodySize": 19,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 8,
+   "filled": [
+    0.99,
+    0.8,
+    0.77,
+    1,
+    1,
+    1,
+    1,
+    0.64
+   ],
+   "motion": {
+    "elements": 37,
+    "css": 0,
+    "transitions": 6,
+    "scripted": 31,
+    "videos": 2,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 7956,
+     "screens": 7.8,
+     "words": 422,
+     "img": 30,
+     "video": 2,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 8,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 29,
+     "videoCount": 2,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "logo.webp",
+      "shot-spires.webp",
+      "shot-map.webp",
+      "shot-temple.webp",
+      "shot-heroes.webp",
+      "shot-story.webp",
+      "shot-final.webp",
+      "shot-spires.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "A painted tower defense with a fully voiced story.",
+     "words": 9,
+     "chars": 50,
+     "lines": 2,
+     "size": 23,
+     "vw": 3,
+     "font": "Bricolage Grotesque",
+     "weight": 500,
+     "tracking": 0,
+     "leading": 1.25,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.66,
+     "top": 874,
+     "tag": "p",
+     "kind": "statement"
+    },
+    "h1": {
+     "text": "",
+     "words": 0,
+     "lines": 1,
+     "size": 35.8,
+     "font": "Bricolage Grotesque"
+    },
+    "headings": [
+     {
+      "text": "Trailer",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 1178,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Screens",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 1961,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "The band",
+      "words": 2,
+      "chars": 8,
+      "lines": 1,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 3085,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Ember",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 51.3,
+      "vw": 6.7,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3982,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "The Rift is open",
+      "words": 4,
+      "chars": 16,
+      "lines": 1,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 4667,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Ten painted lands",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 5040,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Greenhollow",
+      "words": 1,
+      "chars": 11,
+      "lines": 1,
+      "size": 51.3,
+      "vw": 6.7,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 5763,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "How it plays",
+      "words": 3,
+      "chars": 12,
+      "lines": 1,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 6108,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "7",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 57.5,
+      "vw": 7.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.05,
+      "leading": 0.86,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 6295,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "9",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 57.5,
+      "vw": 7.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.05,
+      "leading": 0.86,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.47,
+      "top": 6295,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "68",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 57.5,
+      "vw": 7.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.05,
+      "leading": 0.86,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 6433,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "287",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 57.5,
+      "vw": 7.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.05,
+      "leading": 0.86,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.47,
+      "top": 6433,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "Coming soon",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 80.5,
+      "vw": 10.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.96,
+      "top": 7487,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 13,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 4,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Bricolage Grotesque",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      14,
+      18,
+      23,
+      40,
+      51,
+      58,
+      81
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "Bricolage Grotesque",
+      "size": 17.9,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 8.3
+     },
+     "measureChars": 57,
+     "max": {
+      "size": 80.5,
+      "vw": 10.5,
+      "font": "Bricolage Grotesque",
+      "text": "Coming soon"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f4f3ef",
+     "bodyBgHsl": {
+      "h": 48,
+      "s": 0.19,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#120c1e",
+       "top": 0,
+       "hsl": {
+        "h": 260,
+        "s": 0.43,
+        "l": 0.08
+       }
+      },
+      {
+       "color": "#1c1c1c",
+       "top": 1078,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.11
+       }
+      },
+      {
+       "color": "#000000",
+       "top": 1349,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0
+       }
+      },
+      {
+       "color": "#f4f3ef",
+       "top": 1862,
+       "hsl": {
+        "h": 48,
+        "s": 0.19,
+        "l": 0.95
+       }
+      },
+      {
+       "color": "#e9e7e0",
+       "top": 2118,
+       "hsl": {
+        "h": 47,
+        "s": 0.17,
+        "l": 0.9
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#b8b5ad",
+       "share": 0.45
+      },
+      {
+       "color": "#f4f3ef",
+       "share": 0.34
+      },
+      {
+       "color": "#5a5852",
+       "share": 0.11
+      },
+      {
+       "color": "#222222",
+       "share": 0.09
+      },
+      {
+       "color": "#f4f3ee",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#f4f3ef",
+      "hsl": {
+       "h": 48,
+       "s": 0.19,
+       "l": 0.95
+      },
+      "fg": "#222222"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 3,
+     "inHero": 2,
+     "radius": 0,
+     "height": 52,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content",
+      "Watch the trailer"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 9,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 3,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 6279
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "video",
+      "ratio": 1
+     },
+     {
+      "type": "img",
+      "ratio": 0.09
+     }
+    ],
+    "nav": {
+     "links": 0,
+     "fixed": true,
+     "height": 54,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "bricolage grotesque"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 7956,
+    "margins": {
+     "left": 17,
+     "right": 17
+    },
+    "sections": [
+     {
+      "sel": "section.gk-hero",
+      "tag": "section",
+      "top": 0,
+      "height": 1024,
+      "words": 27,
+      "media": 2,
+      "middle": 0,
+      "heading": null,
+      "left": 13,
+      "right": 17,
+      "textLeft": 17,
+      "textRight": 17,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#trailer.field.on-ink",
+      "tag": "section",
+      "top": 1078,
+      "height": 784,
+      "words": 18,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Trailer",
+       "size": 40,
+       "tag": "h2"
+      },
+      "left": 17,
+      "right": 17,
+      "textLeft": 17,
+      "textRight": 406,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#look.field.gk",
+      "tag": "section",
+      "top": 1862,
+      "height": 1124,
+      "words": 27,
+      "media": 7,
+      "middle": 0,
+      "heading": {
+       "text": "Screens",
+       "size": 40,
+       "tag": "h2"
+      },
+      "left": 17,
+      "right": 17,
+      "textLeft": 17,
+      "textRight": 256,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#heroes.stage.cast",
+      "tag": "section",
+      "top": 2986,
+      "height": 1181,
+      "words": 36,
+      "media": 7,
+      "middle": 0,
+      "heading": {
+       "text": "The band",
+       "size": 40,
+       "tag": "h2"
+      },
+      "left": 17,
+      "right": 17,
+      "textLeft": 17,
+      "textRight": 110,
+      "fullBleed": true,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#story.gk-story",
+      "tag": "section",
+      "top": 4167,
+      "height": 773,
+      "words": 53,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "The Rift is open",
+       "size": 40,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 230,
+      "textLeft": 24,
+      "textRight": 230,
+      "fullBleed": true,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#lands.stage",
+      "tag": "section",
+      "top": 4940,
+      "height": 1068,
+      "words": 42,
+      "media": 11,
+      "middle": 6,
+      "heading": {
+       "text": "Ten painted lands",
+       "size": 40,
+       "tag": "h2"
+      },
+      "left": 17,
+      "right": 17,
+      "textLeft": 17,
+      "textRight": 263,
+      "fullBleed": true,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#play.field.on-ink",
+      "tag": "section",
+      "top": 6008,
+      "height": 1380,
+      "words": 142,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "68",
+       "size": 57,
+       "tag": "b"
+      },
+      "left": 17,
+      "right": 106,
+      "textLeft": 17,
+      "textRight": 106,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field.gk",
+      "tag": "section",
+      "top": 7388,
+      "height": 353,
+      "words": 25,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Coming soon",
+       "size": 81,
+       "tag": "h2"
+      },
+      "left": 17,
+      "right": 235,
+      "textLeft": 17,
+      "textRight": 235,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.foot.short",
+      "tag": "footer",
+      "top": 7740,
+      "height": 216,
+      "words": 22,
+      "media": 0,
+      "middle": 51,
+      "heading": null,
+      "left": 17,
+      "right": 17,
+      "textLeft": 17,
+      "textRight": 17,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "",
+      "size": 36,
+      "top": 758,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 17,
+      "n": 18
+     },
+     {
+      "x": 37,
+      "n": 3
+     }
+    ],
+    "leftBlocks": 21,
+    "bodySize": 18,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 9,
+   "filled": [
+    0.97,
+    0.75,
+    0.83,
+    1,
+    1,
+    1,
+    1,
+    0.47,
+    0.43
+   ],
+   "motion": {
+    "elements": 37,
+    "css": 0,
+    "transitions": 6,
+    "scripted": 31,
+    "videos": 2,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 6770,
+     "screens": 8,
+     "words": 422,
+     "img": 30,
+     "video": 2,
+     "canvas": 0,
+     "svg": 0,
+     "sections": 8,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 7,
+     "videoCount": 2,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "shot-spires.webp",
+      "bg-greenhollow.webp",
+      "hero-ember.webp",
+      "throne.webp",
+      "bg-greenhollow.webp"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "A painted tower defense with a fully voiced story.",
+     "words": 9,
+     "chars": 50,
+     "lines": 2,
+     "size": 20.3,
+     "vw": 5.2,
+     "font": "Bricolage Grotesque",
+     "weight": 500,
+     "tracking": 0,
+     "leading": 1.25,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.92,
+     "top": 637,
+     "tag": "p",
+     "kind": "statement"
+    },
+    "h1": {
+     "text": "",
+     "words": 0,
+     "lines": 1,
+     "size": 34,
+     "font": "Bricolage Grotesque"
+    },
+    "headings": [
+     {
+      "text": "Trailer",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 994,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Screens",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 1547,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "The band",
+      "words": 2,
+      "chars": 8,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 2311,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Ember",
+      "words": 1,
+      "chars": 5,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.82,
+      "top": 3050,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "The Rift is open",
+      "words": 4,
+      "chars": 16,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 3509,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Ten painted lands",
+      "words": 3,
+      "chars": 17,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 3907,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Greenhollow",
+      "words": 1,
+      "chars": 11,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.82,
+      "top": 4364,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "How it plays",
+      "words": 3,
+      "chars": 12,
+      "lines": 1,
+      "size": 32,
+      "vw": 8.2,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 4704,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "7",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 44,
+      "vw": 11.3,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.05,
+      "leading": 0.86,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 4879,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "9",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 44,
+      "vw": 11.3,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.05,
+      "leading": 0.86,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.44,
+      "top": 4879,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "68",
+      "words": 1,
+      "chars": 2,
+      "lines": 1,
+      "size": 44,
+      "vw": 11.3,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.05,
+      "leading": 0.86,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 5004,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "287",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 44,
+      "vw": 11.3,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.05,
+      "leading": 0.86,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.44,
+      "top": 5004,
+      "tag": "b",
+      "kind": "statement"
+     },
+     {
+      "text": "Coming soon",
+      "words": 2,
+      "chars": 11,
+      "lines": 1,
+      "size": 48.8,
+      "vw": 12.5,
+      "font": "Bricolage Grotesque",
+      "weight": 600,
+      "tracking": -0.04,
+      "leading": 0.96,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 6194,
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 13,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 4,
+     "centered": 0,
+     "medianWords": 1,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Bricolage Grotesque",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      13,
+      14,
+      16,
+      17,
+      20,
+      32,
+      40,
+      44,
+      49
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "Bricolage Grotesque",
+      "size": 17,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 8.3
+     },
+     "measureChars": 40,
+     "max": {
+      "size": 48.8,
+      "vw": 12.5,
+      "font": "Bricolage Grotesque",
+      "text": "Coming soon"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#f4f3ef",
+     "bodyBgHsl": {
+      "h": 48,
+      "s": 0.19,
+      "l": 0.95
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#120c1e",
+       "top": 0,
+       "hsl": {
+        "h": 260,
+        "s": 0.43,
+        "l": 0.08
+       }
+      },
+      {
+       "color": "#1c1c1c",
+       "top": 898,
+       "hsl": {
+        "h": 0,
+        "s": 0,
+        "l": 0.11
+       }
+      },
+      {
+       "color": "#f4f3ef",
+       "top": 1451,
+       "hsl": {
+        "h": 48,
+        "s": 0.19,
+        "l": 0.95
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#b8b5ad",
+       "share": 0.45
+      },
+      {
+       "color": "#f4f3ef",
+       "share": 0.34
+      },
+      {
+       "color": "#5a5852",
+       "share": 0.11
+      },
+      {
+       "color": "#222222",
+       "share": 0.09
+      },
+      {
+       "color": "#f4f3ee",
+       "share": 0.01
+      }
+     ],
+     "button": {
+      "bg": "#111111",
+      "hsl": {
+       "h": 0,
+       "s": 0,
+       "l": 0.07
+      },
+      "fg": "#f4f3ef"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 13,
+     "inHero": 2,
+     "radius": 0,
+     "height": 67,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to content",
+      "Watch the trailer"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 9,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "video",
+      "ratio": 1
+     }
+    ],
+    "nav": {
+     "links": 0,
+     "fixed": true,
+     "height": 54,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "bricolage grotesque"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 6770,
+    "margins": {
+     "left": 16,
+     "right": 16
+    },
+    "sections": [
+     {
+      "sel": "section.gk-hero",
+      "tag": "section",
+      "top": 0,
+      "height": 844,
+      "words": 27,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": 14,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#trailer.field.on-ink",
+      "tag": "section",
+      "top": 898,
+      "height": 553,
+      "words": 18,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Trailer",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 46,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#look.field.gk",
+      "tag": "section",
+      "top": 1451,
+      "height": 764,
+      "words": 27,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Screens",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 22,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#heroes.stage.cast",
+      "tag": "section",
+      "top": 2215,
+      "height": 1028,
+      "words": 36,
+      "media": 2,
+      "middle": 0,
+      "heading": {
+       "text": "The band",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 34,
+      "fullBleed": true,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#story.gk-story",
+      "tag": "section",
+      "top": 3243,
+      "height": 568,
+      "words": 53,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "The Rift is open",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 34,
+      "textLeft": 24,
+      "textRight": 34,
+      "fullBleed": true,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#lands.stage",
+      "tag": "section",
+      "top": 3811,
+      "height": 796,
+      "words": 42,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Ten painted lands",
+       "size": 32,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 18,
+      "fullBleed": true,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.rail",
+      "tag": "div",
+      "top": 4704,
+      "height": 127,
+      "words": 16,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 16,
+      "right": 48,
+      "textLeft": 16,
+      "textRight": 48,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "div.main",
+      "tag": "div",
+      "top": 4863,
+      "height": 1139,
+      "words": 123,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "68",
+       "size": 44,
+       "tag": "b"
+      },
+      "left": 16,
+      "right": 24,
+      "textLeft": 16,
+      "textRight": 24,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section.field.gk",
+      "tag": "section",
+      "top": 6098,
+      "height": 402,
+      "words": 25,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Coming soon",
+       "size": 49,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 55,
+      "textLeft": 16,
+      "textRight": 55,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer.foot.short",
+      "tag": "footer",
+      "top": 6500,
+      "height": 270,
+      "words": 22,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": 16,
+      "right": 31,
+      "textLeft": 16,
+      "textRight": 31,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "",
+      "size": 34,
+      "top": 569,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 16,
+      "n": 18
+     },
+     {
+      "x": 36,
+      "n": 3
+     }
+    ],
+    "leftBlocks": 21,
+    "bodySize": 17,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (page background #f4f3ef, section #f4f3ef, section #e9e7e0).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "lopsided",
+   "width": 1440,
+   "message": "A section keeps its content on one side and leaves 687px of the width empty: \"Coming soon\".",
+   "fix": "Fill the other side with what the section has (its picture, a second column, the figure), or defend the void in one sentence."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/home/user/spirekeeper-site/.taste-skill/inspect/desktop-fold.jpg",
+   "pages": [
+    "/home/user/spirekeeper-site/.taste-skill/inspect/desktop-page-01.jpg",
+    "/home/user/spirekeeper-site/.taste-skill/inspect/desktop-page-02.jpg",
+    "/home/user/spirekeeper-site/.taste-skill/inspect/desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "/home/user/spirekeeper-site/.taste-skill/inspect/tablet-fold.jpg",
+   "pages": [
+    "/home/user/spirekeeper-site/.taste-skill/inspect/tablet-page-01.jpg",
+    "/home/user/spirekeeper-site/.taste-skill/inspect/tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "/home/user/spirekeeper-site/.taste-skill/inspect/mobile-fold.jpg",
+   "pages": [
+    "/home/user/spirekeeper-site/.taste-skill/inspect/mobile-page-01.jpg",
+    "/home/user/spirekeeper-site/.taste-skill/inspect/mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

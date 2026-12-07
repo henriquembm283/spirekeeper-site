@@ -2,10 +2,11 @@
 
 The website for Spirekeeper at https://spirekeeper.com (GitHub Pages, branch `main`).
 
-The page itself is written in the `wildlogic-site` repo (`build.py`). To update this site after that page changes:
+Plain files, no build step:
 
-```
-python3 sync.py /path/to/wildlogic-site
-```
+- `index.html`: the page.
+- `assets/site.css`: base styles shared with wildlogic.pt.
+- `assets/game.css`, `assets/game.js`: what only this site has (hero top row, the lands and heroes stages).
+- `assets/img/sk/bg-*.webp`: the big land paintings, from the game's `art/bg`.
 
-Then commit and push. Do not edit `index.html` by hand: the next sync replaces it.
+The privacy policy lives at https://wildlogic.pt/spirekeeper/privacy/ (the address registered in the Play Console).
