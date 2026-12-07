@@ -1,6 +1,6 @@
 {
  "url": "http://localhost:8124/",
- "at": "2026-12-07T11:14:28.017Z",
+ "at": "2026-12-07T11:26:53.224Z",
  "allow": [],
  "viewports": [
   {
@@ -16,7 +16,7 @@
     1,
     1,
     1,
-    0.38,
+    0.39,
     0.28
    ],
    "motion": {
@@ -33,7 +33,7 @@
      "h": 900
     },
     "page": {
-     "height": 7223,
+     "height": 7243,
      "screens": 8,
      "words": 425,
      "img": 30,
@@ -45,7 +45,7 @@
      "overflowCulprits": [],
      "uiFragments": 0,
      "uiAbuse": false,
-     "realPictures": 8,
+     "realPictures": 13,
      "videoCount": 2,
      "uiPictures": 0,
      "pictureSamples": [
@@ -53,8 +53,10 @@
       "shot-spires.webp",
       "bg-greenhollow.webp",
       "hero-ember.webp",
-      "throne.webp",
-      "bg-greenhollow.webp"
+      "hero-ember.webp",
+      "hero-ignis.webp",
+      "hero-ysolde.webp",
+      "hero-volt.webp"
      ],
      "blendText": 0,
      "sideScrollers": 0,
@@ -171,7 +173,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.42,
-      "top": 3317,
+      "top": 3295,
       "tag": "h3",
       "kind": "heading"
      },
@@ -192,7 +194,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.33,
-      "top": 4274,
+      "top": 4294,
       "tag": "h2",
       "kind": "heading"
      },
@@ -213,7 +215,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.55,
-      "top": 4846,
+      "top": 4866,
       "tag": "h2",
       "kind": "heading"
      },
@@ -234,7 +236,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.34,
-      "top": 5043,
+      "top": 5063,
       "tag": "h3",
       "kind": "heading"
      },
@@ -255,7 +257,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.22,
-      "top": 5692,
+      "top": 5712,
       "tag": "h2",
       "kind": "heading"
      },
@@ -276,7 +278,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.16,
-      "top": 5708,
+      "top": 5728,
       "tag": "b",
       "kind": "statement"
      },
@@ -297,7 +299,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.16,
-      "top": 5708,
+      "top": 5728,
       "tag": "b",
       "kind": "statement"
      },
@@ -318,7 +320,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.16,
-      "top": 5708,
+      "top": 5728,
       "tag": "b",
       "kind": "statement"
      },
@@ -339,7 +341,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.16,
-      "top": 5708,
+      "top": 5728,
       "tag": "b",
       "kind": "statement"
      },
@@ -360,7 +362,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.96,
-      "top": 6646,
+      "top": 6666,
       "tag": "h2",
       "kind": "heading"
      }
@@ -548,7 +550,7 @@
        "count": 3,
        "iconTopped": false,
        "rounded": false,
-       "top": 5692
+       "top": 5712
       }
      ]
     },
@@ -574,7 +576,7 @@
      "w": 1440,
      "h": 900
     },
-    "pageH": 7223,
+    "pageH": 7243,
     "margins": {
      "left": 32,
      "right": 32
@@ -649,17 +651,17 @@
       "sel": "section#heroes.stage.cast",
       "tag": "section",
       "top": 2912,
-      "height": 846,
+      "height": 866,
       "words": 36,
-      "media": 2,
-      "middle": 237,
+      "media": 7,
+      "middle": 211,
       "heading": {
        "text": "Ember",
        "size": 82,
        "tag": "h3"
       },
       "left": 32,
-      "right": 120,
+      "right": 93,
       "textLeft": 32,
       "textRight": 775,
       "fullBleed": true,
@@ -671,7 +673,7 @@
      {
       "sel": "section#story.gk-story",
       "tag": "section",
-      "top": 3758,
+      "top": 3778,
       "height": 900,
       "words": 53,
       "media": 1,
@@ -694,7 +696,7 @@
      {
       "sel": "section#lands.stage",
       "tag": "section",
-      "top": 4658,
+      "top": 4678,
       "height": 846,
       "words": 61,
       "media": 1,
@@ -717,7 +719,7 @@
      {
       "sel": "section#play.field.on-ink",
       "tag": "section",
-      "top": 5504,
+      "top": 5524,
       "height": 954,
       "words": 142,
       "media": 0,
@@ -740,7 +742,7 @@
      {
       "sel": "section.field.gk",
       "tag": "section",
-      "top": 6458,
+      "top": 6479,
       "height": 502,
       "words": 25,
       "media": 0,
@@ -763,7 +765,7 @@
      {
       "sel": "footer.foot.short",
       "tag": "footer",
-      "top": 6961,
+      "top": 6981,
       "height": 262,
       "words": 22,
       "media": 0,
@@ -856,7 +858,7 @@
      "h": 1024
     },
     "page": {
-     "height": 7956,
+     "height": 8004,
      "screens": 7.8,
      "words": 422,
      "img": 30,
@@ -996,7 +998,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 3982,
+      "top": 4029,
       "tag": "h3",
       "kind": "heading"
      },
@@ -1017,7 +1019,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.94,
-      "top": 4667,
+      "top": 4714,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1038,7 +1040,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.96,
-      "top": 5040,
+      "top": 5087,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1059,7 +1061,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.9,
-      "top": 5763,
+      "top": 5810,
       "tag": "h3",
       "kind": "heading"
      },
@@ -1080,7 +1082,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.96,
-      "top": 6108,
+      "top": 6155,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1101,7 +1103,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.47,
-      "top": 6295,
+      "top": 6342,
       "tag": "b",
       "kind": "statement"
      },
@@ -1122,7 +1124,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.47,
-      "top": 6295,
+      "top": 6342,
       "tag": "b",
       "kind": "statement"
      },
@@ -1143,7 +1145,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.47,
-      "top": 6433,
+      "top": 6480,
       "tag": "b",
       "kind": "statement"
      },
@@ -1164,7 +1166,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.47,
-      "top": 6433,
+      "top": 6480,
       "tag": "b",
       "kind": "statement"
      },
@@ -1185,7 +1187,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.96,
-      "top": 7487,
+      "top": 7535,
       "tag": "h2",
       "kind": "heading"
      }
@@ -1374,7 +1376,7 @@
        "count": 3,
        "iconTopped": false,
        "rounded": false,
-       "top": 6279
+       "top": 6326
       }
      ]
     },
@@ -1404,7 +1406,7 @@
      "w": 768,
      "h": 1024
     },
-    "pageH": 7956,
+    "pageH": 8004,
     "margins": {
      "left": 17,
      "right": 17
@@ -1479,7 +1481,7 @@
       "sel": "section#heroes.stage.cast",
       "tag": "section",
       "top": 2986,
-      "height": 1181,
+      "height": 1229,
       "words": 36,
       "media": 7,
       "middle": 0,
@@ -1501,7 +1503,7 @@
      {
       "sel": "section#story.gk-story",
       "tag": "section",
-      "top": 4167,
+      "top": 4214,
       "height": 773,
       "words": 53,
       "media": 1,
@@ -1524,7 +1526,7 @@
      {
       "sel": "section#lands.stage",
       "tag": "section",
-      "top": 4940,
+      "top": 4987,
       "height": 1068,
       "words": 42,
       "media": 11,
@@ -1547,7 +1549,7 @@
      {
       "sel": "section#play.field.on-ink",
       "tag": "section",
-      "top": 6008,
+      "top": 6055,
       "height": 1380,
       "words": 142,
       "media": 0,
@@ -1570,7 +1572,7 @@
      {
       "sel": "section.field.gk",
       "tag": "section",
-      "top": 7388,
+      "top": 7435,
       "height": 353,
       "words": 25,
       "media": 0,
@@ -1593,7 +1595,7 @@
      {
       "sel": "footer.foot.short",
       "tag": "footer",
-      "top": 7740,
+      "top": 7788,
       "height": 216,
       "words": 22,
       "media": 0,
@@ -1654,7 +1656,7 @@
     1,
     1,
     1,
-    0.47,
+    0.53,
     0.43
    ],
    "motion": {
@@ -1671,7 +1673,7 @@
      "h": 844
     },
     "page": {
-     "height": 6770,
+     "height": 6792,
      "screens": 8,
      "words": 422,
      "img": 30,
@@ -1808,7 +1810,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.82,
-      "top": 3050,
+      "top": 3072,
       "tag": "h3",
       "kind": "heading"
      },
@@ -1829,7 +1831,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.88,
-      "top": 3509,
+      "top": 3531,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1850,7 +1852,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.92,
-      "top": 3907,
+      "top": 3930,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1871,7 +1873,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.82,
-      "top": 4364,
+      "top": 4386,
       "tag": "h3",
       "kind": "heading"
      },
@@ -1892,7 +1894,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.92,
-      "top": 4704,
+      "top": 4726,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1913,7 +1915,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.44,
-      "top": 4879,
+      "top": 4901,
       "tag": "b",
       "kind": "statement"
      },
@@ -1934,7 +1936,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.44,
-      "top": 4879,
+      "top": 4901,
       "tag": "b",
       "kind": "statement"
      },
@@ -1955,7 +1957,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.44,
-      "top": 5004,
+      "top": 5026,
       "tag": "b",
       "kind": "statement"
      },
@@ -1976,7 +1978,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.44,
-      "top": 5004,
+      "top": 5026,
       "tag": "b",
       "kind": "statement"
      },
@@ -1997,7 +1999,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.92,
-      "top": 6194,
+      "top": 6216,
       "tag": "h2",
       "kind": "heading"
      }
@@ -2188,7 +2190,7 @@
      "w": 390,
      "h": 844
     },
-    "pageH": 6770,
+    "pageH": 6792,
     "margins": {
      "left": 16,
      "right": 16
@@ -2263,7 +2265,7 @@
       "sel": "section#heroes.stage.cast",
       "tag": "section",
       "top": 2215,
-      "height": 1028,
+      "height": 1051,
       "words": 36,
       "media": 2,
       "middle": 0,
@@ -2285,7 +2287,7 @@
      {
       "sel": "section#story.gk-story",
       "tag": "section",
-      "top": 3243,
+      "top": 3266,
       "height": 568,
       "words": 53,
       "media": 1,
@@ -2308,7 +2310,7 @@
      {
       "sel": "section#lands.stage",
       "tag": "section",
-      "top": 3811,
+      "top": 3834,
       "height": 796,
       "words": 42,
       "media": 1,
@@ -2331,7 +2333,7 @@
      {
       "sel": "div.rail",
       "tag": "div",
-      "top": 4704,
+      "top": 4726,
       "height": 127,
       "words": 16,
       "media": 0,
@@ -2350,7 +2352,7 @@
      {
       "sel": "div.main",
       "tag": "div",
-      "top": 4863,
+      "top": 4885,
       "height": 1139,
       "words": 123,
       "media": 0,
@@ -2373,7 +2375,7 @@
      {
       "sel": "section.field.gk",
       "tag": "section",
-      "top": 6098,
+      "top": 6120,
       "height": 402,
       "words": 25,
       "media": 0,
@@ -2396,7 +2398,7 @@
      {
       "sel": "footer.foot.short",
       "tag": "footer",
-      "top": 6500,
+      "top": 6522,
       "height": 270,
       "words": 22,
       "media": 0,
