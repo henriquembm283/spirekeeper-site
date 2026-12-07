@@ -1,6 +1,6 @@
 {
  "url": "http://localhost:8124/",
- "at": "2026-12-07T11:26:53.224Z",
+ "at": "2026-12-07T11:52:05.234Z",
  "allow": [],
  "viewports": [
   {
@@ -11,13 +11,13 @@
    "filled": [
     1,
     1,
-    0.64,
-    0.87,
     1,
     1,
     1,
-    0.39,
-    0.28
+    1,
+    1,
+    1,
+    0.99
    ],
    "motion": {
     "elements": 37,
@@ -33,9 +33,9 @@
      "h": 900
     },
     "page": {
-     "height": 7243,
+     "height": 7223,
      "screens": 8,
-     "words": 425,
+     "words": 424,
      "img": 30,
      "video": 2,
      "canvas": 0,
@@ -152,7 +152,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.47,
-      "top": 3100,
+      "top": 2976,
       "tag": "h2",
       "kind": "heading"
      },
@@ -161,19 +161,19 @@
       "words": 1,
       "chars": 5,
       "lines": 1,
-      "size": 82.2,
-      "vw": 5.7,
+      "size": 57.8,
+      "vw": 4,
       "font": "Bricolage Grotesque",
       "weight": 600,
       "tracking": -0.04,
-      "leading": 0.92,
+      "leading": 1,
       "upper": false,
       "italic": false,
       "mono": false,
       "align": "left",
       "position": "left",
-      "widthRatio": 0.42,
-      "top": 3295,
+      "widthRatio": 0.43,
+      "top": 3310,
       "tag": "h3",
       "kind": "heading"
      },
@@ -194,7 +194,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.33,
-      "top": 4294,
+      "top": 4274,
       "tag": "h2",
       "kind": "heading"
      },
@@ -215,7 +215,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.55,
-      "top": 4866,
+      "top": 4722,
       "tag": "h2",
       "kind": "heading"
      },
@@ -224,19 +224,19 @@
       "words": 1,
       "chars": 11,
       "lines": 1,
-      "size": 82.2,
-      "vw": 5.7,
+      "size": 57.8,
+      "vw": 4,
       "font": "Bricolage Grotesque",
       "weight": 600,
       "tracking": -0.04,
-      "leading": 0.92,
+      "leading": 1,
       "upper": false,
       "italic": false,
       "mono": false,
       "align": "left",
       "position": "left",
-      "widthRatio": 0.34,
-      "top": 5063,
+      "widthRatio": 0.43,
+      "top": 4990,
       "tag": "h3",
       "kind": "heading"
      },
@@ -257,7 +257,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.22,
-      "top": 5712,
+      "top": 5692,
       "tag": "h2",
       "kind": "heading"
      },
@@ -278,7 +278,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.16,
-      "top": 5728,
+      "top": 5708,
       "tag": "b",
       "kind": "statement"
      },
@@ -299,7 +299,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.16,
-      "top": 5728,
+      "top": 5708,
       "tag": "b",
       "kind": "statement"
      },
@@ -320,7 +320,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.16,
-      "top": 5728,
+      "top": 5708,
       "tag": "b",
       "kind": "statement"
      },
@@ -341,7 +341,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.16,
-      "top": 5728,
+      "top": 5708,
       "tag": "b",
       "kind": "statement"
      },
@@ -362,7 +362,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.96,
-      "top": 6666,
+      "top": 6646,
       "tag": "h2",
       "kind": "heading"
      }
@@ -390,7 +390,7 @@
       19,
       26,
       56,
-      82,
+      58,
       94,
       137
      ],
@@ -461,15 +461,6 @@
        }
       },
       {
-       "color": "#f4f3ef",
-       "top": 1905,
-       "hsl": {
-        "h": 48,
-        "s": 0.19,
-        "l": 0.95
-       }
-      },
-      {
        "color": "#e9e7e0",
        "top": 2092,
        "hsl": {
@@ -482,22 +473,22 @@
      "textColors": [
       {
        "color": "#b8b5ad",
-       "share": 0.42
+       "share": 0.53
       },
       {
        "color": "#f4f3ef",
-       "share": 0.37
-      },
-      {
-       "color": "#5a5852",
-       "share": 0.1
+       "share": 0.43
       },
       {
        "color": "#222222",
-       "share": 0.08
+       "share": 0.02
       },
       {
        "color": "#f4f3ee",
+       "share": 0.01
+      },
+      {
+       "color": "#ccff3d",
        "share": 0.01
       }
      ],
@@ -550,7 +541,7 @@
        "count": 3,
        "iconTopped": false,
        "rounded": false,
-       "top": 5712
+       "top": 5692
       }
      ]
     },
@@ -576,7 +567,7 @@
      "w": 1440,
      "h": 900
     },
-    "pageH": 7243,
+    "pageH": 7223,
     "margins": {
      "left": 32,
      "right": 32
@@ -625,7 +616,7 @@
       "pinned": false
      },
      {
-      "sel": "section#look.field.gk",
+      "sel": "section#look.field.on-ink",
       "tag": "section",
       "top": 1905,
       "height": 1008,
@@ -651,19 +642,19 @@
       "sel": "section#heroes.stage.cast",
       "tag": "section",
       "top": 2912,
-      "height": 866,
+      "height": 846,
       "words": 36,
       "media": 7,
       "middle": 211,
       "heading": {
        "text": "Ember",
-       "size": 82,
+       "size": 58,
        "tag": "h3"
       },
       "left": 32,
       "right": 93,
       "textLeft": 32,
-      "textRight": 775,
+      "textRight": 781,
       "fullBleed": true,
       "footer": false,
       "hero": false,
@@ -673,7 +664,7 @@
      {
       "sel": "section#story.gk-story",
       "tag": "section",
-      "top": 3778,
+      "top": 3758,
       "height": 900,
       "words": 53,
       "media": 1,
@@ -696,14 +687,14 @@
      {
       "sel": "section#lands.stage",
       "tag": "section",
-      "top": 4678,
+      "top": 4658,
       "height": 846,
-      "words": 61,
+      "words": 60,
       "media": 1,
       "middle": 8,
       "heading": {
        "text": "Greenhollow",
-       "size": 82,
+       "size": 58,
        "tag": "h3"
       },
       "left": 32,
@@ -719,7 +710,7 @@
      {
       "sel": "section#play.field.on-ink",
       "tag": "section",
-      "top": 5524,
+      "top": 5504,
       "height": 954,
       "words": 142,
       "media": 0,
@@ -740,9 +731,9 @@
       "pinned": false
      },
      {
-      "sel": "section.field.gk",
+      "sel": "section.field.on-ink",
       "tag": "section",
-      "top": 6479,
+      "top": 6458,
       "height": 502,
       "words": 25,
       "media": 0,
@@ -765,7 +756,7 @@
      {
       "sel": "footer.foot.short",
       "tag": "footer",
-      "top": 6981,
+      "top": 6961,
       "height": 262,
       "words": 22,
       "media": 0,
@@ -798,7 +789,7 @@
       "n": 12
      },
      {
-      "x": 63,
+      "x": 58,
       "n": 3
      },
      {
@@ -833,21 +824,20 @@
    "width": 768,
    "height": 1024,
    "load": "load",
-   "screens": 8,
+   "screens": 7,
    "filled": [
     0.99,
-    0.8,
-    0.77,
     1,
     1,
     1,
     1,
-    0.64
+    1,
+    1
    ],
    "motion": {
-    "elements": 37,
+    "elements": 36,
     "css": 0,
-    "transitions": 6,
+    "transitions": 5,
     "scripted": 31,
     "videos": 2,
     "playingVideos": 0
@@ -858,9 +848,9 @@
      "h": 1024
     },
     "page": {
-     "height": 8004,
-     "screens": 7.8,
-     "words": 422,
+     "height": 7090,
+     "screens": 6.9,
+     "words": 390,
      "img": 30,
      "video": 2,
      "canvas": 0,
@@ -977,7 +967,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.96,
-      "top": 3085,
+      "top": 3019,
       "tag": "h2",
       "kind": "heading"
      },
@@ -986,19 +976,19 @@
       "words": 1,
       "chars": 5,
       "lines": 1,
-      "size": 51.3,
-      "vw": 6.7,
+      "size": 48,
+      "vw": 6.3,
       "font": "Bricolage Grotesque",
       "weight": 600,
       "tracking": -0.04,
-      "leading": 0.92,
+      "leading": 1,
       "upper": false,
       "italic": false,
       "mono": false,
       "align": "left",
-      "position": "center",
-      "widthRatio": 0.9,
-      "top": 4029,
+      "position": "right",
+      "widthRatio": 0.51,
+      "top": 3190,
       "tag": "h3",
       "kind": "heading"
      },
@@ -1019,7 +1009,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.94,
-      "top": 4714,
+      "top": 4146,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1040,7 +1030,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.96,
-      "top": 5087,
+      "top": 4452,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1049,19 +1039,19 @@
       "words": 1,
       "chars": 11,
       "lines": 1,
-      "size": 51.3,
-      "vw": 6.7,
+      "size": 48,
+      "vw": 6.3,
       "font": "Bricolage Grotesque",
       "weight": 600,
-      "tracking": -0.04,
-      "leading": 0.92,
+      "tracking": -0.05,
+      "leading": 1,
       "upper": false,
       "italic": false,
       "mono": false,
       "align": "left",
       "position": "center",
-      "widthRatio": 0.9,
-      "top": 5810,
+      "widthRatio": 0.91,
+      "top": 4831,
       "tag": "h3",
       "kind": "heading"
      },
@@ -1082,7 +1072,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.96,
-      "top": 6155,
+      "top": 5241,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1103,7 +1093,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.47,
-      "top": 6342,
+      "top": 5428,
       "tag": "b",
       "kind": "statement"
      },
@@ -1124,7 +1114,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.47,
-      "top": 6342,
+      "top": 5428,
       "tag": "b",
       "kind": "statement"
      },
@@ -1145,7 +1135,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.47,
-      "top": 6480,
+      "top": 5567,
       "tag": "b",
       "kind": "statement"
      },
@@ -1166,7 +1156,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.47,
-      "top": 6480,
+      "top": 5567,
       "tag": "b",
       "kind": "statement"
      },
@@ -1187,7 +1177,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.96,
-      "top": 7535,
+      "top": 6621,
       "tag": "h2",
       "kind": "heading"
      }
@@ -1213,14 +1203,15 @@
      "sizes": [
       13,
       14,
+      16,
       18,
       23,
       40,
-      51,
+      48,
       58,
       81
      ],
-     "sizeCount": 8,
+     "sizeCount": 9,
      "notLoaded": [],
      "body": {
       "font": "Bricolage Grotesque",
@@ -1287,15 +1278,6 @@
        }
       },
       {
-       "color": "#f4f3ef",
-       "top": 1862,
-       "hsl": {
-        "h": 48,
-        "s": 0.19,
-        "l": 0.95
-       }
-      },
-      {
        "color": "#e9e7e0",
        "top": 2118,
        "hsl": {
@@ -1308,19 +1290,15 @@
      "textColors": [
       {
        "color": "#b8b5ad",
-       "share": 0.45
+       "share": 0.6
       },
       {
        "color": "#f4f3ef",
-       "share": 0.34
-      },
-      {
-       "color": "#5a5852",
-       "share": 0.11
+       "share": 0.36
       },
       {
        "color": "#222222",
-       "share": 0.09
+       "share": 0.02
       },
       {
        "color": "#f4f3ee",
@@ -1367,7 +1345,7 @@
      "blurred": 0,
      "roundedBoxes": 0,
      "boxRadius": 0,
-     "squareMedia": 9,
+     "squareMedia": 8,
      "roundedMedia": 0,
      "mediaRadius": 0,
      "textShadow": 0,
@@ -1376,7 +1354,7 @@
        "count": 3,
        "iconTopped": false,
        "rounded": false,
-       "top": 6326
+       "top": 5412
       }
      ]
     },
@@ -1406,7 +1384,7 @@
      "w": 768,
      "h": 1024
     },
-    "pageH": 8004,
+    "pageH": 7090,
     "margins": {
      "left": 17,
      "right": 17
@@ -1455,7 +1433,7 @@
       "pinned": false
      },
      {
-      "sel": "section#look.field.gk",
+      "sel": "section#look.field.on-ink",
       "tag": "section",
       "top": 1862,
       "height": 1124,
@@ -1481,19 +1459,19 @@
       "sel": "section#heroes.stage.cast",
       "tag": "section",
       "top": 2986,
-      "height": 1229,
-      "words": 36,
+      "height": 660,
+      "words": 20,
       "media": 7,
-      "middle": 0,
+      "middle": 6,
       "heading": {
-       "text": "The band",
-       "size": 40,
-       "tag": "h2"
+       "text": "Ember",
+       "size": 48,
+       "tag": "h3"
       },
       "left": 17,
       "right": 17,
       "textLeft": 17,
-      "textRight": 110,
+      "textRight": 49,
       "fullBleed": true,
       "footer": false,
       "hero": false,
@@ -1503,7 +1481,7 @@
      {
       "sel": "section#story.gk-story",
       "tag": "section",
-      "top": 4214,
+      "top": 3646,
       "height": 773,
       "words": 53,
       "media": 1,
@@ -1526,20 +1504,20 @@
      {
       "sel": "section#lands.stage",
       "tag": "section",
-      "top": 4987,
-      "height": 1068,
-      "words": 42,
+      "top": 4418,
+      "height": 723,
+      "words": 28,
       "media": 11,
       "middle": 6,
       "heading": {
-       "text": "Ten painted lands",
-       "size": 40,
-       "tag": "h2"
+       "text": "Greenhollow",
+       "size": 48,
+       "tag": "h3"
       },
       "left": 17,
       "right": 17,
       "textLeft": 17,
-      "textRight": 263,
+      "textRight": 388,
       "fullBleed": true,
       "footer": false,
       "hero": false,
@@ -1549,7 +1527,7 @@
      {
       "sel": "section#play.field.on-ink",
       "tag": "section",
-      "top": 6055,
+      "top": 5141,
       "height": 1380,
       "words": 142,
       "media": 0,
@@ -1570,9 +1548,9 @@
       "pinned": false
      },
      {
-      "sel": "section.field.gk",
+      "sel": "section.field.on-ink",
       "tag": "section",
-      "top": 7435,
+      "top": 6521,
       "height": 353,
       "words": 25,
       "media": 0,
@@ -1595,7 +1573,7 @@
      {
       "sel": "footer.foot.short",
       "tag": "footer",
-      "top": 7788,
+      "top": 6874,
       "height": 216,
       "words": 22,
       "media": 0,
@@ -1625,14 +1603,18 @@
     "edges": [
      {
       "x": 17,
-      "n": 18
+      "n": 16
      },
      {
-      "x": 37,
-      "n": 3
+      "x": 344,
+      "n": 2
+     },
+     {
+      "x": 35,
+      "n": 1
      }
     ],
-    "leftBlocks": 21,
+    "leftBlocks": 19,
     "bodySize": 18,
     "stage": false,
     "explains": true,
@@ -1647,22 +1629,21 @@
    "width": 390,
    "height": 844,
    "load": "load",
-   "screens": 9,
+   "screens": 8,
    "filled": [
     0.97,
-    0.75,
-    0.83,
     1,
     1,
     1,
     1,
-    0.53,
-    0.43
+    1,
+    0.99,
+    0.99
    ],
    "motion": {
-    "elements": 37,
+    "elements": 36,
     "css": 0,
-    "transitions": 6,
+    "transitions": 5,
     "scripted": 31,
     "videos": 2,
     "playingVideos": 0
@@ -1673,9 +1654,9 @@
      "h": 844
     },
     "page": {
-     "height": 6792,
-     "screens": 8,
-     "words": 422,
+     "height": 6029,
+     "screens": 7.1,
+     "words": 390,
      "img": 30,
      "video": 2,
      "canvas": 0,
@@ -1789,7 +1770,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.92,
-      "top": 2311,
+      "top": 2247,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1798,19 +1779,19 @@
       "words": 1,
       "chars": 5,
       "lines": 1,
-      "size": 40,
-      "vw": 10.3,
+      "size": 32.8,
+      "vw": 8.4,
       "font": "Bricolage Grotesque",
       "weight": 600,
       "tracking": -0.04,
-      "leading": 0.92,
+      "leading": 1,
       "upper": false,
       "italic": false,
       "mono": false,
       "align": "left",
-      "position": "center",
-      "widthRatio": 0.82,
-      "top": 3072,
+      "position": "right",
+      "widthRatio": 0.45,
+      "top": 2426,
       "tag": "h3",
       "kind": "heading"
      },
@@ -1831,7 +1812,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.88,
-      "top": 3531,
+      "top": 3030,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1852,7 +1833,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.92,
-      "top": 3930,
+      "top": 3365,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1861,19 +1842,19 @@
       "words": 1,
       "chars": 11,
       "lines": 1,
-      "size": 40,
-      "vw": 10.3,
+      "size": 32.8,
+      "vw": 8.4,
       "font": "Bricolage Grotesque",
       "weight": 600,
-      "tracking": -0.04,
-      "leading": 0.92,
+      "tracking": -0.05,
+      "leading": 1,
       "upper": false,
       "italic": false,
       "mono": false,
       "align": "left",
       "position": "center",
-      "widthRatio": 0.82,
-      "top": 4386,
+      "widthRatio": 0.83,
+      "top": 3585,
       "tag": "h3",
       "kind": "heading"
      },
@@ -1894,7 +1875,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.92,
-      "top": 4726,
+      "top": 3962,
       "tag": "h2",
       "kind": "heading"
      },
@@ -1915,7 +1896,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.44,
-      "top": 4901,
+      "top": 4138,
       "tag": "b",
       "kind": "statement"
      },
@@ -1936,7 +1917,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.44,
-      "top": 4901,
+      "top": 4138,
       "tag": "b",
       "kind": "statement"
      },
@@ -1957,7 +1938,7 @@
       "align": "left",
       "position": "left",
       "widthRatio": 0.44,
-      "top": 5026,
+      "top": 4263,
       "tag": "b",
       "kind": "statement"
      },
@@ -1978,7 +1959,7 @@
       "align": "left",
       "position": "right",
       "widthRatio": 0.44,
-      "top": 5026,
+      "top": 4263,
       "tag": "b",
       "kind": "statement"
      },
@@ -1999,7 +1980,7 @@
       "align": "left",
       "position": "center",
       "widthRatio": 0.92,
-      "top": 6216,
+      "top": 5453,
       "tag": "h2",
       "kind": "heading"
      }
@@ -2029,7 +2010,7 @@
       17,
       20,
       32,
-      40,
+      33,
       44,
       49
      ],
@@ -2089,33 +2070,20 @@
         "s": 0,
         "l": 0.11
        }
-      },
-      {
-       "color": "#f4f3ef",
-       "top": 1451,
-       "hsl": {
-        "h": 48,
-        "s": 0.19,
-        "l": 0.95
-       }
       }
      ],
      "textColors": [
       {
        "color": "#b8b5ad",
-       "share": 0.45
+       "share": 0.6
       },
       {
        "color": "#f4f3ef",
-       "share": 0.34
-      },
-      {
-       "color": "#5a5852",
-       "share": 0.11
+       "share": 0.36
       },
       {
        "color": "#222222",
-       "share": 0.09
+       "share": 0.02
       },
       {
        "color": "#f4f3ee",
@@ -2162,7 +2130,7 @@
      "blurred": 0,
      "roundedBoxes": 0,
      "boxRadius": 0,
-     "squareMedia": 9,
+     "squareMedia": 8,
      "roundedMedia": 0,
      "mediaRadius": 0,
      "textShadow": 0,
@@ -2190,7 +2158,7 @@
      "w": 390,
      "h": 844
     },
-    "pageH": 6792,
+    "pageH": 6029,
     "margins": {
      "left": 16,
      "right": 16
@@ -2239,7 +2207,7 @@
       "pinned": false
      },
      {
-      "sel": "section#look.field.gk",
+      "sel": "section#look.field.on-ink",
       "tag": "section",
       "top": 1451,
       "height": 764,
@@ -2265,14 +2233,14 @@
       "sel": "section#heroes.stage.cast",
       "tag": "section",
       "top": 2215,
-      "height": 1051,
-      "words": 36,
+      "height": 549,
+      "words": 20,
       "media": 2,
-      "middle": 0,
+      "middle": 6,
       "heading": {
-       "text": "The band",
-       "size": 32,
-       "tag": "h2"
+       "text": "Ember",
+       "size": 33,
+       "tag": "h3"
       },
       "left": 16,
       "right": 16,
@@ -2287,7 +2255,7 @@
      {
       "sel": "section#story.gk-story",
       "tag": "section",
-      "top": 3266,
+      "top": 2764,
       "height": 568,
       "words": 53,
       "media": 1,
@@ -2310,20 +2278,20 @@
      {
       "sel": "section#lands.stage",
       "tag": "section",
-      "top": 3834,
-      "height": 796,
-      "words": 42,
+      "top": 3333,
+      "height": 534,
+      "words": 28,
       "media": 1,
       "middle": 0,
       "heading": {
-       "text": "Ten painted lands",
-       "size": 32,
-       "tag": "h2"
+       "text": "Greenhollow",
+       "size": 33,
+       "tag": "h3"
       },
       "left": 16,
       "right": 16,
       "textLeft": 16,
-      "textRight": 18,
+      "textRight": 58,
       "fullBleed": true,
       "footer": false,
       "hero": false,
@@ -2333,7 +2301,7 @@
      {
       "sel": "div.rail",
       "tag": "div",
-      "top": 4726,
+      "top": 3962,
       "height": 127,
       "words": 16,
       "media": 0,
@@ -2352,7 +2320,7 @@
      {
       "sel": "div.main",
       "tag": "div",
-      "top": 4885,
+      "top": 4122,
       "height": 1139,
       "words": 123,
       "media": 0,
@@ -2373,9 +2341,9 @@
       "pinned": false
      },
      {
-      "sel": "section.field.gk",
+      "sel": "section.field.on-ink",
       "tag": "section",
-      "top": 6120,
+      "top": 5357,
       "height": 402,
       "words": 25,
       "media": 0,
@@ -2398,7 +2366,7 @@
      {
       "sel": "footer.foot.short",
       "tag": "footer",
-      "top": 6522,
+      "top": 5759,
       "height": 270,
       "words": 22,
       "media": 0,
@@ -2428,14 +2396,18 @@
     "edges": [
      {
       "x": 16,
-      "n": 18
+      "n": 16
      },
      {
-      "x": 36,
-      "n": 3
+      "x": 186,
+      "n": 2
+     },
+     {
+      "x": 34,
+      "n": 1
      }
     ],
-    "leftBlocks": 21,
+    "leftBlocks": 19,
     "bodySize": 17,
     "stage": false,
     "explains": true,
@@ -2452,7 +2424,7 @@
    "level": "WARN",
    "id": "palette-cream",
    "width": 1440,
-   "message": "Yellow-cream background (page background #f4f3ef, section #f4f3ef, section #e9e7e0).",
+   "message": "Yellow-cream background (page background #f4f3ef, section #e9e7e0, button #f4f3ef).",
    "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
    "alsoAt": [
     768,
@@ -2494,8 +2466,7 @@
    "width": 390,
    "fold": "/home/user/spirekeeper-site/.taste-skill/inspect/mobile-fold.jpg",
    "pages": [
-    "/home/user/spirekeeper-site/.taste-skill/inspect/mobile-page-01.jpg",
-    "/home/user/spirekeeper-site/.taste-skill/inspect/mobile-page-02.jpg"
+    "/home/user/spirekeeper-site/.taste-skill/inspect/mobile-page-01.jpg"
    ],
    "film": []
   }
