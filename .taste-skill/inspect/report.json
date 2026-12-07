@@ -1,6 +1,6 @@
 {
  "url": "http://localhost:8124/",
- "at": "2026-12-07T16:00:38.149Z",
+ "at": "2026-12-07T19:32:59.118Z",
  "allow": [],
  "viewports": [
   {
@@ -20,10 +20,10 @@
     0.99
    ],
    "motion": {
-    "elements": 37,
+    "elements": 38,
     "css": 0,
     "transitions": 6,
-    "scripted": 31,
+    "scripted": 32,
     "videos": 5,
     "playingVideos": 0
    },
@@ -38,7 +38,7 @@
      "words": 424,
      "img": 30,
      "video": 5,
-     "canvas": 0,
+     "canvas": 1,
      "svg": 0,
      "sections": 8,
      "horizontalOverflow": 0,
@@ -645,14 +645,14 @@
       "height": 846,
       "words": 36,
       "media": 7,
-      "middle": 226,
+      "middle": 209,
       "heading": {
        "text": "Ember",
        "size": 58,
        "tag": "h3"
       },
       "left": 32,
-      "right": 109,
+      "right": 91,
       "textLeft": 32,
       "textRight": 781,
       "fullBleed": true,
@@ -835,10 +835,10 @@
     1
    ],
    "motion": {
-    "elements": 36,
+    "elements": 37,
     "css": 0,
     "transitions": 5,
-    "scripted": 31,
+    "scripted": 32,
     "videos": 5,
     "playingVideos": 0
    },
@@ -853,7 +853,7 @@
      "words": 390,
      "img": 30,
      "video": 5,
-     "canvas": 0,
+     "canvas": 1,
      "svg": 0,
      "sections": 8,
      "horizontalOverflow": 0,
@@ -1641,10 +1641,10 @@
     0.99
    ],
    "motion": {
-    "elements": 36,
+    "elements": 37,
     "css": 0,
     "transitions": 5,
-    "scripted": 31,
+    "scripted": 32,
     "videos": 5,
     "playingVideos": 0
    },
@@ -1659,7 +1659,7 @@
      "words": 390,
      "img": 30,
      "video": 5,
-     "canvas": 0,
+     "canvas": 1,
      "svg": 0,
      "sections": 8,
      "horizontalOverflow": 0,
