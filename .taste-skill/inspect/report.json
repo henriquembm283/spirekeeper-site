@@ -1,6 +1,6 @@
 {
  "url": "http://localhost:8124/",
- "at": "2026-12-07T12:03:50.586Z",
+ "at": "2026-12-07T16:00:38.149Z",
  "allow": [],
  "viewports": [
   {
@@ -20,11 +20,11 @@
     0.99
    ],
    "motion": {
-    "elements": 39,
+    "elements": 37,
     "css": 0,
-    "transitions": 8,
+    "transitions": 6,
     "scripted": 31,
-    "videos": 4,
+    "videos": 5,
     "playingVideos": 0
    },
    "metrics": {
@@ -37,7 +37,7 @@
      "screens": 8,
      "words": 424,
      "img": 30,
-     "video": 4,
+     "video": 5,
      "canvas": 0,
      "svg": 0,
      "sections": 8,
@@ -45,8 +45,8 @@
      "overflowCulprits": [],
      "uiFragments": 0,
      "uiAbuse": false,
-     "realPictures": 15,
-     "videoCount": 4,
+     "realPictures": 16,
+     "videoCount": 5,
      "uiPictures": 0,
      "pictureSamples": [
       "logo.webp",
@@ -62,7 +62,7 @@
      "sideScrollers": 0,
      "brokenImages": [],
      "emoji": [],
-     "videosNoPoster": 2
+     "videosNoPoster": 3
     },
     "hero": {
      "text": "A painted tower defense with a fully voiced story.",
@@ -532,7 +532,7 @@
      "blurred": 0,
      "roundedBoxes": 0,
      "boxRadius": 0,
-     "squareMedia": 11,
+     "squareMedia": 12,
      "roundedMedia": 0,
      "mediaRadius": 0,
      "textShadow": 0,
@@ -645,14 +645,14 @@
       "height": 846,
       "words": 36,
       "media": 7,
-      "middle": 0,
+      "middle": 226,
       "heading": {
        "text": "Ember",
        "size": 58,
        "tag": "h3"
       },
       "left": 32,
-      "right": 736,
+      "right": 109,
       "textLeft": 32,
       "textRight": 781,
       "fullBleed": true,
@@ -839,7 +839,7 @@
     "css": 0,
     "transitions": 5,
     "scripted": 31,
-    "videos": 4,
+    "videos": 5,
     "playingVideos": 0
    },
    "metrics": {
@@ -852,7 +852,7 @@
      "screens": 7,
      "words": 390,
      "img": 30,
-     "video": 4,
+     "video": 5,
      "canvas": 0,
      "svg": 0,
      "sections": 8,
@@ -860,8 +860,8 @@
      "overflowCulprits": [],
      "uiFragments": 0,
      "uiAbuse": false,
-     "realPictures": 31,
-     "videoCount": 4,
+     "realPictures": 32,
+     "videoCount": 5,
      "uiPictures": 0,
      "pictureSamples": [
       "logo.webp",
@@ -877,7 +877,7 @@
      "sideScrollers": 0,
      "brokenImages": [],
      "emoji": [],
-     "videosNoPoster": 2
+     "videosNoPoster": 3
     },
     "hero": {
      "text": "A painted tower defense with a fully voiced story.",
@@ -1645,7 +1645,7 @@
     "css": 0,
     "transitions": 5,
     "scripted": 31,
-    "videos": 4,
+    "videos": 5,
     "playingVideos": 0
    },
    "metrics": {
@@ -1658,7 +1658,7 @@
      "screens": 7.2,
      "words": 390,
      "img": 30,
-     "video": 4,
+     "video": 5,
      "canvas": 0,
      "svg": 0,
      "sections": 8,
@@ -1666,8 +1666,8 @@
      "overflowCulprits": [],
      "uiFragments": 0,
      "uiAbuse": false,
-     "realPictures": 9,
-     "videoCount": 4,
+     "realPictures": 10,
+     "videoCount": 5,
      "uiPictures": 0,
      "pictureSamples": [
       "shot-spires.webp",
@@ -2435,7 +2435,7 @@
    "level": "WARN",
    "id": "no-poster",
    "width": 1440,
-   "message": "2 clip(s) without a poster.",
+   "message": "3 clip(s) without a poster.",
    "fix": "Give every clip a poster frame: in the study of 100 Sites of the Day only 31% had one, and the blank or grey boxes before the clips played were recorded as faults (references/imagery.md §11).",
    "alsoAt": [
     768,
