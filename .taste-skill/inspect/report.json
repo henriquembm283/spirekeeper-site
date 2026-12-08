@@ -1,6 +1,6 @@
 {
  "url": "http://localhost:8124/",
- "at": "2026-12-08T11:24:36.685Z",
+ "at": "2026-12-08T15:11:59.616Z",
  "allow": [],
  "viewports": [
   {
@@ -20,9 +20,9 @@
     0.99
    ],
    "motion": {
-    "elements": 38,
+    "elements": 40,
     "css": 0,
-    "transitions": 6,
+    "transitions": 8,
     "scripted": 32,
     "videos": 5,
     "playingVideos": 0
@@ -644,7 +644,7 @@
       "top": 2912,
       "height": 846,
       "words": 36,
-      "media": 7,
+      "media": 8,
       "middle": 209,
       "heading": {
        "text": "Ember",
@@ -690,7 +690,7 @@
       "top": 4658,
       "height": 846,
       "words": 60,
-      "media": 1,
+      "media": 2,
       "middle": 8,
       "heading": {
        "text": "Greenhollow",
@@ -835,9 +835,9 @@
     1
    ],
    "motion": {
-    "elements": 37,
+    "elements": 39,
     "css": 0,
-    "transitions": 5,
+    "transitions": 7,
     "scripted": 32,
     "videos": 5,
     "playingVideos": 0
@@ -1461,7 +1461,7 @@
       "top": 2986,
       "height": 660,
       "words": 20,
-      "media": 7,
+      "media": 8,
       "middle": 6,
       "heading": {
        "text": "Ember",
@@ -1507,7 +1507,7 @@
       "top": 4418,
       "height": 780,
       "words": 28,
-      "media": 11,
+      "media": 12,
       "middle": 6,
       "heading": {
        "text": "Greenhollow",
@@ -1641,9 +1641,9 @@
     0.99
    ],
    "motion": {
-    "elements": 37,
+    "elements": 39,
     "css": 0,
-    "transitions": 5,
+    "transitions": 7,
     "scripted": 32,
     "videos": 5,
     "playingVideos": 0
@@ -2235,7 +2235,7 @@
       "top": 2215,
       "height": 549,
       "words": 20,
-      "media": 2,
+      "media": 3,
       "middle": 6,
       "heading": {
        "text": "Ember",
@@ -2281,7 +2281,7 @@
       "top": 3333,
       "height": 586,
       "words": 28,
-      "media": 1,
+      "media": 2,
       "middle": 0,
       "heading": {
        "text": "Greenhollow",
