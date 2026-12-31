@@ -19,6 +19,7 @@
 <link rel="preload" href="assets/fonts/bricolage-grotesque-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
 <link rel="stylesheet" href="assets/game.css?v=5">
+<link rel="stylesheet" href="assets/forge.css?v=1">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -36,7 +37,7 @@
 </section>
 <nav class="chapters" aria-label="Parts of this page"><div>
   <a class="brand" href="#" aria-label="Spirekeeper, back to top"><img src="assets/img/sk/logo.webp" width="1400" height="174" alt=""></a>
-  <a href="#trailer">Trailer</a><a href="#look">Screens</a><a href="#heroes">Heroes</a><a href="#story">Story</a><a href="#lands">Lands</a><a href="#play">Play</a><a class="join" href="https://discord.gg/HqfFR6pMxE" rel="noopener">Join the Discord</a>
+  <a href="#trailer">Trailer</a><a href="#look">Screens</a><a href="#towers">Towers</a><a href="#heroes">Heroes</a><a href="#story">Story</a><a href="#lands">Lands</a><a href="#play">Play</a><a class="join" href="https://discord.gg/HqfFR6pMxE" rel="noopener">Join the Discord</a>
 </div></nav>
 <section class="field on-ink gk" data-ins id="trailer" aria-labelledby="tr-h">
   <div class="rail"><h2 data-in id="tr-h">Trailer</h2><p data-in>Fifty seconds of the game. Watch the Rift open, the Spires wake and the Hollow King arrive.</p></div>
@@ -53,6 +54,21 @@
       <a href="assets/img/shot-final.webp" data-cap="The final battle against the Hollow King." aria-label="Final battle"><img src="assets/img/shot-final.webp" width="1600" height="900" alt="" loading="lazy"></a>
     </div></div>
   <figure data-in class="main viewer"><img src="assets/img/shot-spires.webp" width="1600" height="900" alt="Towers of every element hold a bridge in the Crystal Spires."><figcaption aria-live="polite">Towers of every element hold a bridge in the Crystal Spires.</figcaption></figure>
+</section>
+<section class="stage forge" data-forge data-ins id="towers" aria-labelledby="to-h">
+  <div class="stage-bd" aria-hidden="true"><img class="on" src="assets/img/sk/bg-cinder-throne.webp" width="1600" height="893" alt="" loading="lazy"><img width="1600" height="893" alt=""></div>
+  <div class="stage-head"><h2 data-in id="to-h">Every tower</h2><p data-in class="gk-lead">Pick an element, a fusion or a super tower, then climb from level 1 to Paragon.</p></div>
+  <div class="forge-spot"><i class="forge-shadow" aria-hidden="true"></i><div class="forge-card"><img class="forge-still" src="assets/forge/art/fire-3.webp" width="293" height="384" alt="Fire, painted" loading="lazy"><i class="forge-light" aria-hidden="true"></i></div></div>
+  <div data-in class="stage-info">
+    <h3 class="stage-name" data-f="name">Fire</h3>
+    <p class="stage-no" data-f="no">Fire tower, level 3</p>
+    <p class="stage-say" data-f="say">Explodes on impact and hurts groups. Cannot hit flyers.</p>
+    <div class="forge-ranks" role="group" aria-label="Level"></div>
+  </div>
+  <div data-in class="forge-bar">
+    <div class="forge-sets" role="group" aria-label="Kind of tower"><button type="button" data-set="el" aria-pressed="true">Elements</button><button type="button" data-set="fu" aria-pressed="false">Fusions</button><button type="button" data-set="su" aria-pressed="false">Super towers</button></div>
+    <ul class="forge-picks" aria-label="Towers"></ul>
+  </div>
 </section>
 <section class="stage cast" data-stage data-ins id="heroes" aria-labelledby="he-h">
   <div class="stage-bd" aria-hidden="true"><img class="on" src="assets/img/sk/bg-greenhollow.webp" width="1600" height="893" alt="" loading="lazy"><img width="1600" height="893" alt=""><video class="stage-vid" muted loop playsinline preload="none" tabindex="-1"></video></div>
@@ -140,5 +156,6 @@
 <script src="assets/vendor/motion-12.43.0.js" defer></script>
 <script src="assets/site.js" defer></script>
 <script src="assets/game.js?v=7" defer></script>
+<script src="assets/forge.js?v=1" defer></script>
 </body>
 </html>
