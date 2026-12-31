@@ -1,24 +1,23 @@
-/* Spirekeeper site: the Towers section (3D viewer). Built on the .stage section from game.css; only what is new lives here. */
+/* Spirekeeper site: the Towers section (tilting tower paintings). Built on the .stage section from game.css; only what is new lives here. */
 #towers { --from: #1c1c1c; --to: #1c1c1c; grid-template-rows: auto minmax(0, 1fr) auto auto; }
-/* the 3D picture covers the whole section; the text sits on top of it */
-.forge-view { position: absolute; inset: 0; z-index: -2; outline: none; }
-.forge-view:focus-visible { outline: 3px solid var(--paper); outline-offset: -6px; }
-.forge-gl { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; transition: opacity 700ms var(--out); touch-action: pan-y; cursor: grab; }
-.is-3d .forge-gl { opacity: 1; }
-.forge.held .forge-gl { cursor: grabbing; }
-/* the 3D picture is lit on its own: keep only the soft blend into the sections above and below, no extra dimming */
-#towers::after { background: linear-gradient(to bottom, var(--from) 0, transparent 14%, transparent 86%, var(--to) 100%); }
+/* the land behind leans the other way: depth without any 3D engine */
+#towers .stage-bd { translate: calc(var(--tx, 0) * -14px) calc(var(--ty, 0) * -8px); scale: 1.04; }
+#towers::after { background: linear-gradient(to bottom, var(--from) 0, transparent 14%, transparent 86%, var(--to) 100%), radial-gradient(ellipse 60% 70% at 72% 55%, transparent 40%, rgb(18 12 30 / .45) 100%), rgb(18 12 30 / .22); }
 
 .forge .stage-head { grid-column: 1 / span 6; grid-row: 1; }
-/* the empty place where the tower stands (the 3D camera aims at it) */
-.forge-spot { grid-column: 7 / -1; grid-row: 1 / 4; position: relative; display: grid; place-items: center; pointer-events: none; min-height: 0; }
-.forge-still { max-height: min(100%, 560px); width: auto; object-fit: contain; filter: drop-shadow(0 18px 30px rgb(0 0 0 / .5)); transition: opacity 400ms var(--out); }
-.is-3d .forge-still { opacity: 0; }
-/* while the first model loads: a thin line that runs under the painting */
-.forge-wait { position: absolute; left: 50%; bottom: 8%; width: 120px; height: 2px; translate: -50% 0; background: rgb(244 243 239 / .2); overflow: hidden; opacity: 0; transition: opacity 200ms linear; }
-.forge-wait::after { content: ""; position: absolute; inset: 0; width: 40%; background: var(--cw); animation: forge-run 1.1s var(--io) infinite; }
-.is-loading .forge-wait, .is-busy .forge-wait { opacity: 1; }
-@keyframes forge-run { from { translate: -100% 0; } to { translate: 250% 0; } }
+/* the place where the tower stands */
+.forge-spot { grid-column: 7 / -1; grid-row: 1 / 4; position: relative; display: grid; place-items: center; min-height: 0; perspective: 900px; touch-action: pan-y; }
+.forge-card { --lx: calc(50% + var(--tx, 0) * 38%); --ly: calc(30% + var(--ty, 0) * 30%); position: relative; height: min(100%, 540px); aspect-ratio: 293 / 384; max-width: 100%;
+  transform: rotateY(calc(var(--tx, 0) * 16deg)) rotateX(calc(var(--ty, 0) * -9deg)); transform-style: preserve-3d; transition: opacity 260ms var(--out), translate 420ms var(--out); }
+.forge-still { width: 100%; height: 100%; object-fit: contain; object-position: 50% 100%;
+  filter: drop-shadow(calc(var(--tx, 0) * -10px) 10px 14px rgb(0 0 0 / .45)); }
+/* light that sits only on the painted tower (masked by the painting itself) and moves as it tilts */
+.forge-light { position: absolute; inset: 0; pointer-events: none; -webkit-mask: var(--mask) 50% 100% / contain no-repeat; mask: var(--mask) 50% 100% / contain no-repeat;
+  background: radial-gradient(circle at var(--lx) var(--ly), rgb(255 246 226 / .55), transparent 42%), linear-gradient(calc(90deg + var(--tx, 0) * 40deg), transparent 55%, color-mix(in srgb, var(--cw2, var(--cw)) 55%, transparent) 100%);
+  mix-blend-mode: soft-light; }
+/* the soft shadow on the ground, sliding away from the light */
+.forge-shadow { position: absolute; left: 50%; bottom: 4%; width: min(60%, 300px); height: 34px; translate: calc(-50% + var(--tx, 0) * -22px) 0; border-radius: 50%; background: radial-gradient(closest-side, rgb(0 0 0 / .6), transparent); filter: blur(4px); scale: calc(1 + var(--tx, 0) * var(--tx, 0) * .15) 1; }
+.forge-spot.swap .forge-card { opacity: 0; translate: 0 16px; transition-duration: 120ms; }
 
 .forge .stage-info { grid-column: 1 / span 5; grid-row: 3; }
 .forge .stage-say { min-height: 2.6em; }
@@ -43,13 +42,6 @@
 .forge-picks button:focus-visible { outline: 3px solid var(--paper); outline-offset: 2px; }
 .forge-picks button:active { scale: .97; }
 
-/* a quiet hint until the tower is first turned */
-.forge-hint { position: absolute; right: var(--m); top: calc(var(--m) * 2); margin: 0; font-size: var(--step-small); font-weight: 500; color: var(--paper); display: flex; align-items: center; gap: 10px; opacity: 0; transition: opacity 400ms var(--out); pointer-events: none; }
-.forge-hint::before { content: ""; width: 28px; height: 2px; background: var(--cw); }
-.is-3d .forge-hint { opacity: .85; }
-.is-3d.was-turned .forge-hint { opacity: 0; }
-.forge-go { position: absolute; right: var(--m); top: calc(var(--m) * 2); }
-.forge-go[hidden] { display: none; }
 
 @media (max-width: 899px) {
   #towers { height: auto; min-height: 0; grid-template-rows: auto min(52svh, 440px) auto auto; }
@@ -64,11 +56,8 @@
   .forge-picks img { height: 52px; }
   .forge-picks span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); padding: 0; }
   .forge-picks button { padding: 4px 2px; }
-  .forge-hint { display: none; }
-  .forge-go { top: auto; bottom: auto; left: 50%; right: auto; translate: -50% 0; grid-row: 2; position: relative; grid-column: 1 / -1; align-self: end; justify-self: center; }
 }
 @media (min-width: 900px) and (max-height: 800px) { .forge-picks img { height: 58px; } }
 @media (prefers-reduced-motion: reduce) {
-  .forge-gl, .forge-still, .forge-picks img, .forge-hint { transition: none; }
-  .forge-wait::after { animation: none; width: 100%; }
+  .forge-card, .forge-picks img { transition: none; }
 }

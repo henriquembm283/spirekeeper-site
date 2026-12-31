@@ -1,6 +1,5 @@
-/* Spirekeeper site: the Towers section. Pick a family, a tower and a level; the 3D view shows it, the painting stands in when 3D cannot run.
-   This file is small and plain. The 3D part (assets/forge/forge3d.min.js) is only fetched when the section comes near the screen,
-   and only on devices that can run it. Everything here keeps working without it. */
+/* Spirekeeper site: the Towers section. Pick a family, a tower and a level; its painting stands in front of its land
+   and tilts toward the mouse, with light moving across it (CSS 3D, no WebGL, nothing extra to download). */
 (() => {
   const root = document.querySelector("[data-forge]"); if (!root) return;
   const base = "assets/forge/", reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -39,17 +38,16 @@
   const kind = (set, k, r) => r[0] === "-paragon" ? `${T[k][0]} Paragon, the top of the line` : set === "el" ? `${T[k][0]} tower, ${r[1].toLowerCase()}` : set === "fu" ? (r[0] ? "Fusion Paragon" : "Fusion tower") : "Super tower, always at full power";
 
   const $ = (s) => root.querySelector(s);
-  const view = $(".forge-view"), still = $(".forge-still"), spot = $(".forge-spot"), sets = [...root.querySelectorAll(".forge-sets button")];
+  const still = $(".forge-still"), spot = $(".forge-spot"), sets = [...root.querySelectorAll(".forge-sets button")];
   const picks = $(".forge-picks"), ranks = $(".forge-ranks"), info = $(".stage-info"), bd = [...root.querySelectorAll(".stage-bd img")];
   const f = (n) => root.querySelector(`[data-f="${n}"]`);
-  let set = "el", key = "fire", rank = 0, gl = null, mode = "still", top = 0;
+  let set = "el", key = "fire", rank = 0, top = 0;
 
   const item = () => {
     const r = SETS[set].ranks[Math.min(rank, SETS[set].ranks.length - 1)], name = T[key][0], file = key + r[0];
-    const next = SETS[set].ranks.map((q) => base + "models/" + key + q[0] + ".glb").filter((u) => !u.endsWith(file + ".glb"));
-    return { key, file, fx: key, model: base + "models/" + file + ".glb", art: base + "art/" + file + ".webp", land: T[key][4],
-      bg: `assets/img/sk/bg-${T[key][4]}.webp`, ground: `${base}ground/${T[key][4]}.webp`, color: T[key][1], color2: T[key][2] || T[key][1],
-      size: r[2], next, title: r[0] === "-paragon" ? name + " Paragon" : name, kind: kind(set, key, r), say: line(set, key, r) };
+    return { key, file, art: base + "art/" + file + ".webp", land: T[key][4],
+      bg: `assets/img/sk/bg-${T[key][4]}.webp`, color: T[key][1], color2: T[key][2] || T[key][1],
+      title: r[0] === "-paragon" ? name + " Paragon" : name, kind: kind(set, key, r), say: line(set, key, r) };
   };
 
   // the row of towers for the picked family
@@ -74,12 +72,14 @@
     picks.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.k === key ? "true" : "false"));
     ranks.querySelectorAll("button").forEach((b, i) => b.setAttribute("aria-pressed", i === rank ? "true" : "false"));
     f("name").textContent = it.title; f("no").textContent = it.kind; f("say").textContent = it.say;
-    root.style.setProperty("--cw", it.color);
-    view.setAttribute("aria-label", `${it.title}. ${gl ? "3D model: drag, or use the left and right arrow keys, to turn it." : "Painting of the tower."}`);
+    root.style.setProperty("--cw", it.color); root.style.setProperty("--cw2", it.color2);
     if (info && !reduce) { info.classList.remove("swap"); void info.offsetWidth; info.classList.add("swap"); }
-    // the painting behind (until the 3D view draws its own)
+    // the land behind
     const next = bd[1 - top]; if (next.getAttribute("src") !== it.bg) { const p = new Image(); p.src = it.bg; const flip = () => { next.src = it.bg; next.classList.add("on"); bd[top].classList.remove("on"); top = 1 - top; }; p.decode ? p.decode().then(flip, flip) : (p.onload = flip); }
-    if (gl) gl.show(it); else { still.src = it.art; still.alt = `${it.title}, painted`; }
+    // the tower: the old one dips away, the new one rises in its place
+    const p2 = new Image(); p2.src = it.art; spot.classList.add("swap");
+    const put = () => { if (it.file !== item().file) return; still.src = it.art; still.alt = `${it.title}, painted`; card.style.setProperty("--mask", `url("${new URL(it.art, document.baseURI).href}")`); spot.classList.remove("swap"); };
+    const go = () => setTimeout(put, reduce ? 0 : 140); p2.decode ? p2.decode().then(go, go) : (p2.onload = go);
   };
   sets.forEach((b) => b.addEventListener("click", () => { if (set === b.dataset.set) return; set = b.dataset.set; key = SETS[set].keys[0]; rank = set === "el" ? 2 : 0; build(); show(); }));
   // arrows walk the rows
@@ -87,30 +87,31 @@
     const d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0; if (!d) return; const bs = [...row.querySelectorAll("button")]; const i = bs.indexOf(document.activeElement); if (i < 0) return;
     e.preventDefault(); const n = bs[(i + d + bs.length) % bs.length]; n.focus(); n.click();
   }));
-  view.addEventListener("keydown", (e) => { if (!gl) return; const d = e.key === "ArrowRight" ? 1 : e.key === "ArrowLeft" ? -1 : 0; if (d) { e.preventDefault(); gl.nudge(d); } });
   rank = 2; build(); show();
 
-  // ---- can this device run the 3D view?
-  const webgl = (() => { try { const c = document.createElement("canvas"); return !!c.getContext("webgl2"); } catch (e) { return false; } })();
-  const lean = (navigator.connection && navigator.connection.saveData) || (navigator.deviceMemory && navigator.deviceMemory < 4) || (navigator.hardwareConcurrency && navigator.hardwareConcurrency < 4);
-  const go = $(".forge-go");
-  const fail = (why) => { if (gl) { gl.dispose(); gl = null; } root.classList.remove("is-3d", "is-loading"); root.classList.add("no-3d"); mode = "still"; show(); if (why === "slow" && go) go.hidden = true; };
-  const load = () => {
-    if (gl || mode === "loading") return; mode = "loading"; root.classList.add("is-loading"); if (go) go.hidden = true;
-    import(new URL(base + "forge3d.min.js?v=1", document.baseURI).href).then((m) => {
-      gl = m.start(view, {
-        spot: () => { const a = view.getBoundingClientRect(), b = spot.getBoundingClientRect(); return b.width ? { x: (b.left + b.width / 2 - a.left) / a.width, y: (b.top + b.height / 2 - a.top) / a.height, h: b.height / a.height, w: b.width / a.width } : null; },
-        busy: (on) => root.classList.toggle("is-busy", on),
-        ready: () => { root.classList.add("is-3d"); root.classList.remove("is-loading"); mode = "3d"; },
-        touched: () => root.classList.add("was-turned"),
-        fail,
-      });
-      if (!gl) return fail("webgl");
-      view.tabIndex = 0; show();
-    }, () => fail("load"));
+  // ---- the tilt: the painting leans toward the mouse (or the finger while dragging), its light moves across it,
+  // its shadow slides the other way and the land behind shifts a little, so it reads as an object standing in front of the land.
+  // Only transforms and two CSS variables change per frame; nothing runs while the section is off screen.
+  const card = $(".forge-card"), back = $(".stage-bd");
+  let tx = 0, ty = 0, x = 0, y = 0, near = false, raf = 0, then = 0, last = -1e9, drag = null;
+  const loop = (now) => {
+    raf = 0; const dt = Math.min(0.05, then ? (now - then) / 1000 : 0.016); then = now;
+    // after two seconds without the mouse it sways on its own, slowly
+    const idle = !drag && now - last > 2000, ax = idle ? Math.sin(now / 2600) * 0.45 : tx, ay = idle ? Math.sin(now / 3700) * 0.25 : ty;
+    const k = 1 - Math.exp(-dt * (idle ? 2 : 9)); x += (ax - x) * k; y += (ay - y) * k;
+    root.style.setProperty("--tx", x.toFixed(4)); root.style.setProperty("--ty", y.toFixed(4));
+    if (near) raf = requestAnimationFrame(loop);
   };
-  if (!webgl) { root.classList.add("no-3d"); return; }
-  // on a lean device (data saver, little memory, few cores) the 3D view waits for a tap; elsewhere it loads as the section comes near
-  if (lean) { if (go) { go.hidden = false; go.addEventListener("click", load); } return; }
-  new IntersectionObserver((es, io) => { if (es[0].isIntersecting) { io.disconnect(); load(); } }, { rootMargin: "500px 0px" }).observe(root);
+  const wake = () => { if (!raf && near && !reduce) { then = 0; raf = requestAnimationFrame(loop); } };
+  const aim = (cx, cy) => { const r = card.getBoundingClientRect(), w = Math.max(r.width, 200), h = Math.max(r.height, 260);
+    tx = Math.max(-1, Math.min(1, (cx - (r.left + r.width / 2)) / (w * 1.6))); ty = Math.max(-1, Math.min(1, (cy - (r.top + r.height / 2)) / (h * 1.2))); last = performance.now(); wake(); };
+  if (!reduce && card) {
+    root.addEventListener("pointermove", (e) => { if (e.pointerType === "mouse") aim(e.clientX, e.clientY); else if (drag) { tx = Math.max(-1, Math.min(1, drag.x + (e.clientX - drag.cx) / 140)); last = performance.now(); wake(); } });
+    root.addEventListener("pointerleave", (e) => { if (e.pointerType === "mouse") { tx = ty = 0; } });
+    // on a touch screen: drag sideways over the tower to tilt it; up and down still scrolls the page
+    spot.addEventListener("pointerdown", (e) => { if (e.pointerType === "mouse") return; drag = { cx: e.clientX, x: tx }; });
+    const end = () => { if (drag) { drag = null; tx = ty = 0; last = performance.now(); wake(); } };
+    addEventListener("pointerup", end); addEventListener("pointercancel", end);
+    new IntersectionObserver(([e]) => { near = e.isIntersecting; if (near) wake(); }, { threshold: 0.05 }).observe(root);
+  }
 })();
